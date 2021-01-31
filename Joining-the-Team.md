@@ -2,7 +2,7 @@
 Welcome to the Civic Opportunity Project Team! This guide will help get you up to speed on what you need to know to get started as a project team member.
 
 ## Getting Started
-If you have not read the Guide for New Volunteers, please do so.
+If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.
 
 1. Read Introduction to the Project
 2. Fill in our Volunteer Interest Form
