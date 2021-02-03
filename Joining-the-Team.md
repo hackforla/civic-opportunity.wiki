@@ -7,11 +7,11 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Read [Introduction to the Project](https://github.com/hackforla/civic-opportunity/wiki)
 2. Fill in our [Volunteer Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfVSmfQpFIFGpxETvRUrGlkzBMLQ08g9dIdgYS_AXz34aMW0Q/viewform)
 3. Join the [Civic Opportunity Slack channel](https://hackforla.slack.com/archives/C016CJZ8VTN) and introduce yourself
-4. Slack our PM Ray with your Gmail address
-5. Accept your Google Drive invite to access the shared folder
-6. Add yourself to the Team Roster and inform Ray once complete
-7. Review the Glossary
-8. Attend our weekly meetings on Thursdays @ 4pm PST and Sundays @ 9am PST via Zoom
+4. Slack our PM [Ray](https://hackforla.slack.com/archives/D015SBE0JR1) with your Gmail address
+5. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ)
+6. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1gVqztgAXXL3A_6nUaSXez84NZHwiSg627k8l94-ceTA/edit#gid=1806338047) and inform Ray once complete
+7. Review the Glossary (in progress)
+8. Attend our weekly meetings on Thursdays @ 4pm PST and Sundays @ 9am PST via [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)
 
 ## Who are you?
 Click the link that applies to you to find a sequence of immediate action steps:
