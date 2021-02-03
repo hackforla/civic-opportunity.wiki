@@ -14,7 +14,13 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 8. Attend our weekly meetings on Thursdays @ 4pm PST and Sundays @ 9am PST via [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)
 
 ## Who are you?
-Click the link that applies to you to find a sequence of immediate action steps:
+Click the link that applies to you to find a sequence of immediate action steps: (in progress)
+- Web Developer
+- UX/UI Designer
+- Data Scientist
+- Content Writer
+- Product Manager/Owner
+- Other Volunteer 
 
 ## Accessibility Standards
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
