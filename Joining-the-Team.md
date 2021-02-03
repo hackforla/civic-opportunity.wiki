@@ -5,7 +5,7 @@ Welcome to the Civic Opportunity Project Team! This guide will help get you up t
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.
 
 1. Read [Introduction to the Project](https://github.com/hackforla/civic-opportunity/wiki)
-2. Fill in our Volunteer Interest Form
+2. Fill in our [Volunteer Interest Form](https://docs.google.com/forms/d/e/1FAIpQLSfVSmfQpFIFGpxETvRUrGlkzBMLQ08g9dIdgYS_AXz34aMW0Q/viewform)
 3. Join the Civic Opportunity Slack channel and introduce yourself
 4. Slack our PM Ray with your Gmail address
 5. Accept your Google Drive invite to access the shared folder
