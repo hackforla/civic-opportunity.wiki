@@ -7,7 +7,7 @@
 [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team)
 
 ### Information
-Resources
+Resources (in progress)
 
 ### Glossary
-Glossary
+Glossary (in progress)
