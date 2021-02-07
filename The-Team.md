@@ -4,6 +4,6 @@
 
 [Tan Zhou](https://hackforla.slack.com/team/UPMSC27G8) - UX Researcher
 
-[Tania Khan](https://hackforla.slack.com/team/U01LF2MSSHG) - UX/UI Designer
+[Tania Khan](https://hackforla.slack.com/team/U01LF2MSSHG) - Product Designer/Researcher
 
 [Ryan Doria](https://hackforla.slack.com/team/U01K4D68AFN) - Organizational Development Specialist
