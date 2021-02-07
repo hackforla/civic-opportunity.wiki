@@ -1,4 +1,5 @@
 - Bonnie Wolfe - Executive Director/Agile Coach
 - Ray Fambro - Product Manager
 - Tan Zhou - UX Researcher
+- Tania Khan - UI/UX Designer
 - Ryan Doria - Organizational Development Specialist
