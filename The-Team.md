@@ -1,5 +1,9 @@
-- Bonnie Wolfe - Executive Director/Agile Coach
-- Ray Fambro - Product Manager
-- Tan Zhou - UX Researcher
-- Tania Khan - UI/UX Designer
-- Ryan Doria - Organizational Development Specialist
+[Bonnie Wolfe](https://hackforla.slack.com/team/UE1UG1YFP) - Executive Director/Agile Coach
+
+[Ray Fambro](https://hackforla.slack.com/team/U015QPJS34M) - Product Manager
+
+[Tan Zhou](https://hackforla.slack.com/team/UPMSC27G8) - UX Researcher
+
+[Tania Khan](https://hackforla.slack.com/team/U01LF2MSSHG) - UI/UX Designer
+
+[Ryan Doria](https://hackforla.slack.com/team/U01K4D68AFN) - Organizational Development Specialist
