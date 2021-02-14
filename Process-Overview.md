@@ -13,7 +13,7 @@ Additionally we have some other interrelated tracking tools:
 ### Step 1: [Organization Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Organization-Role-Definitions)
 ### Step 2: [Community of Practice Creation](https://github.com/hackforla/civic-opportunity/wiki/Community-of-Practice-Creation)
 ### Step 3: [Model Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Model-Pilot-Projects)
-### Step 4: Establish External Partnerships for Recruitment
+### Step 4: [Establish External Partnerships for Recruitment](https://github.com/hackforla/civic-opportunity/wiki/Establish-External-Partnerships-for-Recruitment)
 ### Step 5: Establish Organization Affinity Groups
 ### Step 6: Professional Development Training
 ### Step 7: Automation Components
