@@ -1,7 +1,5 @@
 # Welcome to the Civic Opportunity Project Wiki!
 
-## Introduction to the Project
-
 ### What is the Civic Opportunity Project?
 The Civic Opportunity Project seeks to create a curated journey process of professional development for non-traditional and underrepresented civic tech volunteers.
 
