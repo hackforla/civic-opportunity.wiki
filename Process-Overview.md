@@ -11,7 +11,7 @@ Additionally we have some other interrelated tracking tools:
 ### Project Initiatives/Steps:
 
 ### Step 1: [Organization Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Organization-Role-Definitions)
-### Step 2: Community of Practice Creation
+### Step 2: [Community of Practice Creation](https://github.com/hackforla/civic-opportunity/wiki/Community-of-Practice-Creation)
 ### Step 3: Model Pilot Projects
 ### Step 4: Establish External Partnerships for Recruitment
 ### Step 5: Establish Organization Affinity Groups
