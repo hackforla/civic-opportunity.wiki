@@ -18,4 +18,4 @@ Additionally we have some other interrelated tracking tools:
 ### Step 6: [Professional Development Training](https://github.com/hackforla/civic-opportunity/wiki/Professional-Development-Training)
 ### Step 7: [Automation Components](https://github.com/hackforla/civic-opportunity/wiki/Automation-Components)
 
-## For our brigade wide deliverables, please see our Output Page
+## For our brigade wide deliverables, please see our [Output Page](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
