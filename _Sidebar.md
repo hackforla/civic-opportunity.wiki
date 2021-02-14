@@ -6,6 +6,12 @@
 
 [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team)
 
+### Our Process
+Process Overview (in progress)
+
+### Our Output
+Process Overview (in progress)
+
 ### Information
 Resources (in progress)
 
