@@ -1,5 +1,5 @@
 ## Process Overview
-This project is 100% open source, transparent and community led.
+🌐 This project is 100% open source, transparent and community led.
 
 ### Project Tracking
 Our work in progress can be seen on our main [Github Project Board](https://github.com/hackforla/civic-opportunity/projects/1)
