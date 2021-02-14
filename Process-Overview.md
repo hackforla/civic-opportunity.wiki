@@ -15,7 +15,7 @@ Additionally we have some other interrelated tracking tools:
 ### Step 3: [Model Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Model-Pilot-Projects)
 ### Step 4: [Establish External Partnerships for Recruitment](https://github.com/hackforla/civic-opportunity/wiki/Establish-External-Partnerships-for-Recruitment)
 ### Step 5: [Establish Organization Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Establish-Organization-Affinity-Groups)
-### Step 6: Professional Development Training
+### Step 6: [Professional Development Training](https://github.com/hackforla/civic-opportunity/wiki/Professional-Development-Training)
 ### Step 7: Automation Components
 
 ## For our brigade wide deliverables, please see our Output Page
