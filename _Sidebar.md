@@ -1,19 +1,18 @@
-### Introduction
+## Introduction
 [About the Project](https://github.com/hackforla/civic-opportunity/wiki)
 
-### Our Team
+## Our Team
 [Joining the Team](https://github.com/hackforla/civic-opportunity/wiki/Joining-the-Team)
 
 [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team)
 
-### Our Process
+## Our Process
 Process Overview (in progress)
 
-### Our Output
+## Our Output
 Process Overview (in progress)
 
-### Information
+## Information
 Resources (in progress)
 
-### Glossary
 Glossary (in progress)
