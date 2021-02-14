@@ -7,7 +7,7 @@
 [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team)
 
 ## Our Process
-Process Overview (in progress)
+[Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 
 ## Our Output
 Process Overview (in progress)
