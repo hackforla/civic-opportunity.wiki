@@ -10,7 +10,7 @@
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 
 ## Our Output
-Output Overview (in progress)
+[Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
 ## Information
 Resources (in progress)
