@@ -12,9 +12,10 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 6. Create Github profile/handle and notify [Bonnie](https://hackforla.slack.com/team/UE1UG1YFP). She will add you to the project board.
 7. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1gVqztgAXXL3A_6nUaSXez84NZHwiSg627k8l94-ceTA/edit#gid=1806338047) and inform Ray once complete
 8. Review the project [OKR document](https://docs.google.com/spreadsheets/d/15Y3RkkoWC9GPilLF5G8IiS3cLYWs3ZiqtOXp2C--PvM/edit#gid=30376616)
-9. Review the Glossary (in progress)
-10. Attend our weekly meetings on Thursdays @ 4pm PST and Sundays @ 9am PST via [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)
-11. Document project questions in this [Github Issue](https://github.com/hackforla/civic-opportunity/issues/64)
+9. Review the [Project Initiatives](https://docs.google.com/document/d/1s1ZiPiepMi-VEYKqoa93kP8STUnDKCt9LMnF1CXMTTw/edit)
+10. Review the Glossary (in progress)
+11. Attend our weekly meetings on Thursdays @ 4pm PST and Sundays @ 9am PST via [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)
+12. Document project questions in this [Github Issue](https://github.com/hackforla/civic-opportunity/issues/64)
 
 ## Who are you?
 Click the link that applies to you to find a sequence of immediate action steps: (in progress)
