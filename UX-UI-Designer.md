@@ -2,8 +2,8 @@ IN PROGRESS
 
 ## Starting Checklist
 
-1. Read the generic software development lifecycle diagram developed for Hack for LA.
-2. Brainstorm potential opportunities for the Civic Opportunity Project lifecycle to expand beyond the generic framework. 
+1. Review the generic [software development lifecycle diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view) developed for Hack for LA.
+2. Brainstorm potential opportunities for the Civic Opportunity Project lifecycle to expand beyond the generic framework.
 2. Start crafting a Persona and User Stories Board.
 3. Review any UX/UI issues on the Project Management Board and identify actionable backlog items.
 4. Review HfLA [Figma](https://www.figma.com/file/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=5326%3A26395) progress board and communicate potential ideas for role recruitment website journey.
