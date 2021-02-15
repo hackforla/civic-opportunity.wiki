@@ -27,7 +27,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 - Product Manager/Owner
 - Other Volunteer 
 
-### Roles we will be recruiting for soon (express your interest now):
+### Roles we will be recruiting for soon ([express your interest now](https://forms.gle/E4hFpyPYm36FFb3X7)):
 - Web Developer
 - UX/UI Designer
 
