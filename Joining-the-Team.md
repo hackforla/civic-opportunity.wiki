@@ -23,13 +23,15 @@ Click the link that applies to you to find a sequence of immediate action steps:
 - Special Projects Coordinator
 - Project/Pilot Management
 - [UX/UI Designer](https://github.com/hackforla/civic-opportunity/wiki/UX-UI-Designer)
-- Other Volunteer 
 
 ### Roles we will be recruiting for soon ([express your interest now](https://forms.gle/E4hFpyPYm36FFb3X7)):
 - Web Developer
 - Data Analyst
 - Content Strategist/UX Writer
 - QA Engineer
+- Other Volunteer 
+
+If you are looking to join another project immediately, you can check out other projects staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
 ## Accessibility Standards
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
