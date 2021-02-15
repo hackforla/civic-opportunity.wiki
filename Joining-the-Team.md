@@ -21,7 +21,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 Click the link that applies to you to find a sequence of immediate action steps:
 ### Roles we are currently recruiting for:
 - [Special Projects Coordinator](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects-Coordinator)
-- Project/Pilot Management
+- [Project/Pilot Management](https://github.com/hackforla/civic-opportunity/wiki/Project-Pilot-Management)
 - [UX/UI Designer](https://github.com/hackforla/civic-opportunity/wiki/UX-UI-Designer)
 
 ### Roles we will be recruiting for soon ([express your interest now](https://forms.gle/E4hFpyPYm36FFb3X7)):
