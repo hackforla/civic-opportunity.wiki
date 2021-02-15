@@ -20,16 +20,15 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 ## Who are you?
 Click the link that applies to you to find a sequence of immediate action steps:
 ### Roles we are currently recruiting for:
-- Web Developer
-- UX/UI Designer
-- Data Scientist
-- Content Writer
-- Product Manager/Owner
+- Special Projects Coordinator
+- Project/Pilot Management
 - Other Volunteer 
 
 ### Roles we will be recruiting for soon ([express your interest now](https://forms.gle/E4hFpyPYm36FFb3X7)):
 - Web Developer
-- UX/UI Designer
+- Data Analyst
+- Content Strategist/UX Writer
+- QA Engineer
 
 ## Accessibility Standards
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
