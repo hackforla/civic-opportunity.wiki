@@ -22,7 +22,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 ### Roles we are currently recruiting for:
 - Special Projects Coordinator
 - Project/Pilot Management
-- UX/UI Designer
+- [UX/UI Designer](https://github.com/hackforla/civic-opportunity/wiki/UX-UI-Designer)
 - Other Volunteer 
 
 ### Roles we will be recruiting for soon ([express your interest now](https://forms.gle/E4hFpyPYm36FFb3X7)):
