@@ -13,6 +13,6 @@
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
 ## Information
-Resources (in progress)
+[Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
 
 Glossary (in progress)
