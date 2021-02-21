@@ -1,5 +1,5 @@
 ## Overview
-To align on a consensus strategy approach across projects while providing visibility to all within the project networks.
+**To align on a consensus strategy approach across projects while providing visibility to all within the project networks.**
 
 ### How? 
 Establish a discussion forum for each role discipline in the form of a weekly/bi-weekly virtual meeting. 
