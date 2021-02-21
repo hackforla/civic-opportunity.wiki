@@ -17,4 +17,5 @@ Establish a discussion forum for each role discipline in the form of a weekly/bi
 
 ## Issues
 
+### Resources
 1. [Community of Practice Home](https://github.com/hackforla/communities-of-practice/blob/main/README.md)
