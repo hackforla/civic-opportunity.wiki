@@ -1,5 +1,5 @@
 ## Overview
-To clearly define all potential role categories and individual titles that Hack for LA uses on its projects. These descriptions will be made available across the organization.
+**To clearly define all potential role categories and individual titles that Hack for LA uses on its projects. These descriptions will be made available across the organization.**
 
 ### How? 
 Populate templates with role definitions. This will be a living document available for internal members to iterate upon.
