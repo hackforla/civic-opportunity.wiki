@@ -1,5 +1,5 @@
 ## Overview
-**The culmination of the Civic Opportunity Project will result in the creation of a less manual journey candidate process for volunteers. Each step will be evaluated for potential automation capacity and implemented based on a value/lift exercise. **
+**The culmination of the Civic Opportunity Project will result in the creation of a less manual journey candidate process for volunteers. Each step will be evaluated for potential automation capacity and implemented based on a value/lift exercise.**
 
 ### How? 
 Build automation components into the recruiting experience
