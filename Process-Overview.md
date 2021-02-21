@@ -11,7 +11,7 @@ Additionally we have some other interrelated tracking tools:
 ### Project Initiatives/Steps:
 
 ### Step 1: [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
-### Step 2: [Community of Practice](https://github.com/hackforla/civic-opportunity/wiki/Community-of-Practice)
+### Step 2: [Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
 ### Step 3: [Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Pilot-Projects)
 ### Step 4: [Recruitment Partnerships](https://github.com/hackforla/civic-opportunity/wiki/Recruitment-Partnerships)
 ### Step 5: [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
