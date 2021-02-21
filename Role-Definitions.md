@@ -4,6 +4,8 @@
 ### How? 
 1. Create Template for role Definitions
 2. Create Role Document for each Area of Practice
+- UI/UX
+- Product
 3. Create a Index of 2
 4. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
 
