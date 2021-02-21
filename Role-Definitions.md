@@ -2,8 +2,8 @@
 **To clearly define all potential role categories and individual titles that Hack for LA uses on its projects. These descriptions will be made available across the organization.**
 
 ### How? 
-Create Template for role Definitions
-Populate templates with role definitions (This will be a living document available for internal members to iterate upon).
+- Create Template for role Definitions
+ - Populate templates with role definitions (This will be a living document available for internal members to iterate upon).
 
 ### Purpose 
 To be able to connect new volunteers with opportunities and to define scope and interest for roles.
