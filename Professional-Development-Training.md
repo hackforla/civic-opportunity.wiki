@@ -26,3 +26,6 @@ Identify volunteers within the HfLA that can host review workshops. Establish a 
 - [Decode and Conquer Book](https://www.amazon.com/Decode-Conquer-Answers-Management-Interviews-ebook/dp/B07ZV8BM2S/ref=sr_1_1?crid=SFQWJ0WUTGV0&dchild=1&keywords=decode+and+conquer&qid=1613923935&sprefix=decode%2Caps%2C160&sr=8-1)
 ### Engineering
 - [Cracking the Coding Interview Book](https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850/ref=sr_1_1?crid=X6EEG5ERCPPU&dchild=1&keywords=cracking+the+coding+interview&qid=1613923986&sprefix=cracking+%2Caps%2C177&sr=8-1)
+### General Tech Resources
+- [Exponent Courses](https://www.tryexponent.com/)
+- [Salary Negotiation](https://candor.co/)
