@@ -17,3 +17,12 @@ Identify volunteers within the HfLA that can host review workshops. Establish a 
 - Add/assign team champion or PM 
 
 ## Issues
+
+### Resources
+### Product Management
+- [Google APM Prep Article](https://medium.com/nerd-for-tech/cracking-the-google-associate-product-management-apm-interview-4d03696062a8)
+- [Free Youtube Exponent Videos](https://www.youtube.com/channel/UCjm_qVkCPjOVDz9BWjNqO9A)
+- [Cracking the PM Interview Book](https://www.amazon.com/Cracking-PM-Interview-Product-Technology/dp/0984782818/ref=sr_1_1?crid=1JUUJ0IVWYZPG&dchild=1&keywords=cracking+the+pm+interview&qid=1613923886&sprefix=cracking+the+pm%2Caps%2C151&sr=8-1)
+- [Decode and Conquer Book](https://www.amazon.com/Decode-Conquer-Answers-Management-Interviews-ebook/dp/B07ZV8BM2S/ref=sr_1_1?crid=SFQWJ0WUTGV0&dchild=1&keywords=decode+and+conquer&qid=1613923935&sprefix=decode%2Caps%2C160&sr=8-1)
+### Engineering
+- [Cracking the Coding Interview Book](https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850/ref=sr_1_1?crid=X6EEG5ERCPPU&dchild=1&keywords=cracking+the+coding+interview&qid=1613923986&sprefix=cracking+%2Caps%2C177&sr=8-1)
