@@ -8,6 +8,7 @@
 - Product
 3. Create a Index of 2
 4. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
+5. Meet with Communities of Practice to refine and gather additional definitions.
 
 ### Purpose 
 To be able to connect new volunteers with opportunities and to define scope and interest for roles.
