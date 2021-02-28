@@ -4,26 +4,41 @@
 ### How? 
 1. Create [Template](https://docs.google.com/document/d/1Zev68NTNHk4KBOYLta07QMK0kKSBQk6771VcGv0eO9c/edit) for Role Definitions
 1. Create Role Document for each Area of Practice
+Product Management
+   - Lead Product Manager
    - Product Manager
    - Product Owner
    - Business Analyst
+   - Special Projects Coordinator
+UX/UI Design
    - UX Designer
    - UI Designer
-   - Content Strategist/UX Writer
+Research
+   - UX Research Lead
    - UX Researcher
+   - Content Strategist/UX Writer
+   - Program Designer
+   - Community of Practice Lead
+Data Science
    - Data Scientist
-   - Data Engineer
    - Data Analyst
+Engineering
    - Front-End Developer
    - Back-End Developer
    - Full-Stack Developer
    - QA Engineer
+Ops
+   - Data Engineer (Dev Ops)
    - Database Architect
-   - Special Projects Coordinator
+Marketing
    - Marketing and Communications Director
    - Marketing and Communications Manager
    - Marketing and Communications Coordinator
    - Marketing and Communications Intern
+Revenue
+   - Institutional Giving Manager
+   - Individual Giving Manager
+   - Project Fundraising Specialist
 
 1. Create an Index of 2
 1. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
