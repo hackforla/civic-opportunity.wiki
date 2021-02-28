@@ -3,7 +3,7 @@
 
 ### How? 
 1. Create [Template](https://docs.google.com/document/d/1Zev68NTNHk4KBOYLta07QMK0kKSBQk6771VcGv0eO9c/edit) for Role Definitions
-1. Create Role Document for each Area of Practice
+2. Create Role Document for each Area of Practice (list below):
 ### Product Management
    - Lead Product Manager
    - Product Manager
@@ -40,9 +40,9 @@
    - Individual Giving Manager
    - Project Fundraising Specialist
 
-1. Create Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) files
-1. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
-1. Meet with Communities of Practice to refine and gather additional definitions.
+3. Create Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) files
+4. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
+5. Meet with Communities of Practice to refine and gather additional definitions.
 
 ### Purpose 
 To be able to connect new volunteers with opportunities and to define scope and interest for roles.
