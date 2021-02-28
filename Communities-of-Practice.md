@@ -1,5 +1,5 @@
 ## Overview
-**To align on a consensus strategy approach across projects while providing visibility to all within the project networks.**
+**To align on a consensus strategy approach across projects while providing visibility to all within the project networks. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+communities+of+practice%22) for list of issues related to this initiative.**
 
 ### How? 
 Establish a discussion forum for each role discipline in the form of a weekly/bi-weekly virtual meeting. 
