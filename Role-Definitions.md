@@ -40,7 +40,7 @@
    - Individual Giving Manager
    - Project Fundraising Specialist
 
-1. Create an Index of 2
+1. Create Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) files
 1. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
 1. Meet with Communities of Practice to refine and gather additional definitions.
 
