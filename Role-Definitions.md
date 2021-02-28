@@ -2,10 +2,29 @@
 **To clearly define all potential role categories and individual titles that Hack for LA uses on its projects. These descriptions will be made available across the organization.**
 
 ### How? 
-1. Create Template for role Definitions
+1. Create [Template](https://docs.google.com/document/d/1Zev68NTNHk4KBOYLta07QMK0kKSBQk6771VcGv0eO9c/edit) for Role Definitions
 1. Create Role Document for each Area of Practice
-   - UI/UX
-   - Product
+   - Product Manager
+   - Product Owner
+- Business Analyst
+- UX Designer
+- UI Designer
+- Content Strategist/UX Writer
+- UX Researcher
+- Data Scientist
+- Data Engineer
+- Data Analyst
+- Front-End Developer
+- Back-End Developer
+- Full-Stack Developer
+- QA Engineer
+- Database Architect
+- Special Projects Coordinator
+- Marketing and Communications Director
+- Marketing and Communications Manager
+- Marketing and Communications Coordinator
+- Marketing and Communications Intern
+
 1. Create a Index of 2
 1. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
 1. Meet with Communities of Practice to refine and gather additional definitions.
