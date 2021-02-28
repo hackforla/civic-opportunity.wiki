@@ -1,5 +1,5 @@
 ## Overview
-**Many volunteers come into Hack for LA looking for insight on eventual job transition preparation. Although the development of technical skills is crucial to the competitive workforce, understanding how to leverage networks, and how to prepare for interviews and resumes will also be necessary for candidate success for life after HfLA.**
+**Many volunteers come into Hack for LA looking for insight on eventual job transition preparation. Although the development of technical skills is crucial to the competitive workforce, understanding how to leverage networks, and how to prepare for interviews and resumes will also be necessary for candidate success for life after HfLA. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+professional+dev+training%22) for list of issues related to this initiative.**
 
 ### How? 
 Provide resume and LinkedIn review as well as interview preparation
