@@ -15,7 +15,8 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 9. Review the [Project Initiatives](https://docs.google.com/document/d/1s1ZiPiepMi-VEYKqoa93kP8STUnDKCt9LMnF1CXMTTw/edit)
 10. Review the Glossary (in progress)
 11. Attend our weekly meetings on Thursdays @ 4pm PST and Sundays @ 9am PST via [Zoom](https://us02web.zoom.us/j/4451450308?pwd=U0JobzZqN0xGSXBUUkRsNlB5YzJiQT09)
-12. Document project questions in this [Github Issue](https://github.com/hackforla/civic-opportunity/issues/64)
+12. Review the contents of our [Continuous Milestone](https://github.com/hackforla/civic-opportunity/milestone/5) and complete any relevant tasks
+13. Document project questions in this [Github Issue](https://github.com/hackforla/civic-opportunity/issues/64)
 
 ## Who are you?
 Click the link that applies to you to find a sequence of immediate action steps:
