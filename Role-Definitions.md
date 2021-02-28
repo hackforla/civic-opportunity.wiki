@@ -25,7 +25,7 @@
    - Marketing and Communications Coordinator
    - Marketing and Communications Intern
 
-1. Create a Index of 2
+1. Create an Index of 2
 1. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
 1. Meet with Communities of Practice to refine and gather additional definitions.
 
