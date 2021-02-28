@@ -1,5 +1,5 @@
 ## Overview
-**The creation and implementation of Pilot Projects will allow for all around project efficiency. Once a Pilot has been identified as crucial, it will be rolled out into a standard process throughout the org.**
+**The creation and implementation of Pilot Projects will allow for all around project efficiency. Once a Pilot has been identified as crucial, it will be rolled out into a standard process throughout the org. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+pilot+projects%22) for list of issues related to this initiative.**
 
 ### How? 
 Create project strategy templates that can be used for all HfLA projects.
