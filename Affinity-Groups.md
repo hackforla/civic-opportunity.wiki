@@ -1,5 +1,5 @@
 ## Overview
-**Being able to connect peer groups through shared life experiences can be instrumental to professional confidence, growth and mentorship. Examples of potential affinity groups are: Veterans in Tech, Women in Tech, Parents in Tech, LGBTQ in Tech, Latinos in Tech, Black in Tech, etc.**
+**Being able to connect peer groups through shared life experiences can be instrumental to professional confidence, growth and mentorship. Examples of potential affinity groups are: Veterans in Tech, Women in Tech, Parents in Tech, LGBTQ in Tech, Latinos in Tech, Black in Tech, etc. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+affinity+groups%22) for list of issues related to this initiative.**
 
 ### How? 
 Provide channels for volunteers to connect with like-minded peers with similar shared experiences/lifestyles.
