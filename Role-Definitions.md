@@ -1,5 +1,5 @@
 ## Overview
-**To clearly define all potential role categories and individual titles that Hack for LA uses on its projects. These descriptions will be made available across the organization.**
+**To clearly define all potential role categories and individual titles that Hack for LA uses on its projects. These descriptions will be made available across the organization. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+role+definitions%22) for list of issues related to this initiative.**
 
 ### How? 
 1. Create [Template](https://docs.google.com/document/d/1Zev68NTNHk4KBOYLta07QMK0kKSBQk6771VcGv0eO9c/edit) for Role Definitions
