@@ -6,24 +6,24 @@
 1. Create Role Document for each Area of Practice
    - Product Manager
    - Product Owner
-- Business Analyst
-- UX Designer
-- UI Designer
-- Content Strategist/UX Writer
-- UX Researcher
-- Data Scientist
-- Data Engineer
-- Data Analyst
-- Front-End Developer
-- Back-End Developer
-- Full-Stack Developer
-- QA Engineer
-- Database Architect
-- Special Projects Coordinator
-- Marketing and Communications Director
-- Marketing and Communications Manager
-- Marketing and Communications Coordinator
-- Marketing and Communications Intern
+   - Business Analyst
+   - UX Designer
+   - UI Designer
+   - Content Strategist/UX Writer
+   - UX Researcher
+   - Data Scientist
+   - Data Engineer
+   - Data Analyst
+   - Front-End Developer
+   - Back-End Developer
+   - Full-Stack Developer
+   - QA Engineer
+   - Database Architect
+   - Special Projects Coordinator
+   - Marketing and Communications Director
+   - Marketing and Communications Manager
+   - Marketing and Communications Coordinator
+   - Marketing and Communications Intern
 
 1. Create a Index of 2
 1. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
