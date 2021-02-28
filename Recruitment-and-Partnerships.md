@@ -1,3 +1,4 @@
+UPDATE DESCRIPTIONS (ADD PLAN FOR INTERNAL RECRUITING AS WELL)
 ## Overview
 **There are many organizations willing to offer professional services to the non-profit tech sector. Leveraging these partners will allow us to scale marketability and gain exposure to a vast diverse talent pool.**
 
