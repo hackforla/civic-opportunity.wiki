@@ -55,5 +55,3 @@ Developing a defined scope for all roles will provide a clear structure and dire
 
 ### Pending Tasks
 - Add/assign team champion or PM 
-
-## Issues
