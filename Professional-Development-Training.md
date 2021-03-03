@@ -16,8 +16,6 @@ Identify volunteers within the HfLA that can host review workshops. Establish a 
 ### Pending Tasks
 - Add/assign team champion or PM 
 
-## Issues
-
 ### Resources
 ### Product Management
 - [Google APM Prep Article](https://medium.com/nerd-for-tech/cracking-the-google-associate-product-management-apm-interview-4d03696062a8)
