@@ -22,7 +22,7 @@ To provide education, awareness and camaraderie amongst organization volunteers.
 Volunteers will talk about their respective projects in an open forum dialogue during the Community of Practice with the intention of gathering feedback from the larger group. New volunteers can use this platform to gather knowledge on approach/process as well.
 
 ### Lift
-Organize all HfLA volunteers information into Docs based on discipline. Create surveys to gauge interest and availability. Add each volunteer to their respective CoP Slack groups and socialize meeting days/times. (Pilot: Specific Role Recruitment)
+Organize all HfLA volunteers information into Docs based on discipline. Create surveys to gauge interest and availability. Add each volunteer to their respective CoP Slack groups and socialize meeting days/times. This process will be built upon in the [Specific Role Recruitment Pilot](https://github.com/hackforla/civic-opportunity/milestone/9).
 
 ### Pending Tasks
 - Add/assign team champion or PM 
