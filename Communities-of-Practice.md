@@ -7,6 +7,14 @@ Establish a discussion forum for each role discipline in the form of a weekly/bi
 2. Create a [Google Form Survey](https://docs.google.com/forms/d/1oop91HNNGa2g_K5M1uZ9gqo4utP0FMNhaOrWObioB9o/edit) to gauge Community of Practice interest and availability for one discipline area first (Started with Product Management).
 3. Gather framework ideas from other external active Communities of Practice groups.
 4. Evaluate current HfLA Communities of Practice to understand success/pain points (Data Science CoP was the only active group at the time).
+5. Identify new Communities of Practice and create repository boards as necessary:
+   - [Product Management](https://github.com/hackforla/product-management)
+   - [UI/UX](https://github.com/hackforla/UI-UX)
+   - [Ops](https://github.com/hackforla/ops)
+   - [Marketing](https://github.com/hackforla/marketing)
+   - [Data Science](https://github.com/hackforla/data-science)
+   - [Revenue](https://github.com/hackforla/revenue)
+   - [Engineering](https://github.com/hackforla/engineering)
 5. Identify HfLA volunteers that are interested in being Community of Practice Leads (this person is responsible for running each meeting).
 6. Establish a cadence of regular meet days/times for CoP meetings 
 7. Create a Community of Practice Roster document to document and understand active users and roles within HfLA.
