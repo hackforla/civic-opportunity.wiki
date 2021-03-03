@@ -29,3 +29,4 @@ Organize all HfLA volunteers information into Docs based on discipline. Create s
 
 ### Resources
 1. [Community of Practice Home](https://github.com/hackforla/communities-of-practice/blob/main/README.md)
+2. [UX/UI Community of Practice Drive](https://drive.google.com/drive/folders/1os-4KyGnL0SXIeyfoDICOEpG5CO_1MaV)
