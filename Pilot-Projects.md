@@ -15,5 +15,3 @@ We will beta test and gather data on several Pilot Projects. The ones with the m
 
 ### Pending Tasks
 - Add/assign team champion or PM 
-
-## Issues
