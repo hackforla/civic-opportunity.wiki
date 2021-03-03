@@ -15,5 +15,3 @@ Survey the HfLA network to gauge interest in Affinity Groups and gather feedback
 
 ### Pending Tasks
 - Add/assign team champion or PM 
-
-## Issues
