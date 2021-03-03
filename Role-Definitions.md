@@ -3,7 +3,7 @@
 
 ### How? 
 1. Create [Template](https://docs.google.com/document/d/1Zev68NTNHk4KBOYLta07QMK0kKSBQk6771VcGv0eO9c/edit) for Role Definitions
-2. Create Role Document for each Area of Practice (list below):
+2. Create [Role Definitions](https://docs.google.com/document/d/1X6d6-Sm_QDQPobiRfqachCSajAOpqRLVUsdCnczhhts/edit#heading=h.1ju3y3vysg9p) document for each Area of Practice (list below):
 ### Product Management
    - Lead Product Manager
    - Product Manager
