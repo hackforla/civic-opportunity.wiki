@@ -40,9 +40,8 @@
    - Individual Giving Manager
    - Project Fundraising Specialist
 
-3. Create Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) files
-4. Populate 2 with with role definitions (These will be a living document available for internal members to iterate upon).
-5. Meet with Communities of Practice to refine and gather additional definitions.
+3. Meet with Communities of Practice to refine role definitions and brainstorm on any necessary additional roles.
+4. Finalize definitions and Create a Master Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) file for Step 2.
 
 ### Purpose 
 To be able to connect new volunteers with opportunities and to define scope and interest for roles.
