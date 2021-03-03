@@ -17,7 +17,5 @@ Identify our specific needs and target organizations that can assist align with 
 ### Pending Tasks
 - Add/assign team champion or PM 
 
-## Issues
-
 ### Resources
 [Diversity Personas](https://docs.google.com/document/d/1c4kDdtmAX_DCwuDK4JwfIMatdEojXIIZDO16ins0qW4/edit#heading=h.tbpa0jgv4np1)
