@@ -1,1 +1,1 @@
-The Wiki is a working document and we would love to improve it. Please compile any questions and suggestions you may have and submit it via creating an issue.
+The Wiki is a working document and we would love to improve it. Please compile any questions and suggestions you may have and submit it via [creating an issue](https://docs.google.com/document/d/1Hv0fTdbCZwxOlY2BL93aQ9YQflk_2wTYWLn2S6ft7Wk/edit).
