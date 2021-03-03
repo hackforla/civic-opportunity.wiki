@@ -51,7 +51,7 @@ We want to be able to connect new volunteers with opportunities and to define sc
 When a new project comes online, we will post a role description publicly on the website with details about the role along with the need capacity. Furthermore, we can post these roles on our outreach platforms/sites to expand awareness as well.
 
 ### Lift
-Developing a clear scope for all roles will provide a clear structure and direction for recruiting from the proper pipelines. This process will be built upon in the [Specific Role Recruitment Pilot](https://github.com/hackforla/civic-opportunity/milestone/9).
+Developing a defined scope for all roles will provide a clear structure and direction for recruiting from the proper pipelines. This process will be built upon in the [Specific Role Recruitment Pilot](https://github.com/hackforla/civic-opportunity/milestone/9).
 
 ### Pending Tasks
 - Add/assign team champion or PM 
