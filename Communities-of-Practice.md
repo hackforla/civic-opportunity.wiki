@@ -3,7 +3,17 @@
 
 ### How? 
 Establish a discussion forum for each role discipline in the form of a weekly/bi-weekly virtual meeting.
-1. Create a [Google Form Survey](https://docs.google.com/forms/d/1oop91HNNGa2g_K5M1uZ9gqo4utP0FMNhaOrWObioB9o/edit) to gauge Community of Practice interest (Started with Product Management).
+1. Establish an intent, purpose and goal for Communities of Practice. Define this clearly (Refer to Ryan's draft in [Issue #117](https://github.com/hackforla/civic-opportunity/issues/117#issuecomment-774558782))
+2. Create a [Google Form Survey](https://docs.google.com/forms/d/1oop91HNNGa2g_K5M1uZ9gqo4utP0FMNhaOrWObioB9o/edit) to gauge Community of Practice interest and availability for one discipline area first (Started with Product Management).
+3. Gather framework ideas from other external active Communities of Practice groups.
+4. Evaluate current HfLA Communities of Practice to understand success/pain points (Data Science CoP was the only active group at the time).
+5. Identify HfLA volunteers that are interested in being Community of Practice Leads (this person is responsible for running each meeting).
+6. Establish a cadence of regular meet days/times for CoP meetings 
+7. Create a Community of Practice Roster document to document and understand active users and roles within HfLA.
+8. Create a [Community of Practice Repository](https://github.com/hackforla/communities-of-practice). This will function as the designated project board for all disciplines.
+9. Develop a Google Form Survey to gauge participant satisfaction level and CoP effectiveness based on initial goals/purpose.
+10. Social the survey to volunteers once they have completed 1 of CoP participation
+11. Iterate CoP structure based on volunteer experience pain points.
 
 ### Purpose 
 To provide education, awareness and camaraderie amongst organization volunteers.
