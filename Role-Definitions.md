@@ -4,7 +4,7 @@
 ### How? 
 1. Create [Template](https://docs.google.com/document/d/1Zev68NTNHk4KBOYLta07QMK0kKSBQk6771VcGv0eO9c/edit) for Role Definitions
 2. Identify applicable target personas/user groups for HfLA volunteer network (See [Issue #7](https://github.com/hackforla/civic-opportunity/issues/7)).
-2. Create [Role Definitions](https://docs.google.com/document/d/1X6d6-Sm_QDQPobiRfqachCSajAOpqRLVUsdCnczhhts/edit#heading=h.1ju3y3vysg9p) document for each Area of Practice (list below):
+3. Create [Role Definitions](https://docs.google.com/document/d/1X6d6-Sm_QDQPobiRfqachCSajAOpqRLVUsdCnczhhts/edit#heading=h.1ju3y3vysg9p) document for each Area of Practice (list below):
 ### Product Management
    - Lead Product Manager
    - [Product Manager](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/product-manager.md)
@@ -41,8 +41,8 @@
    - Individual Giving Manager
    - Project Fundraising Specialist
 
-3. Meet with Communities of Practice to refine role definitions and brainstorm on any necessary additional roles.
-4. Finalize definitions and Create a Master Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) file for Step 2.
+4. Meet with Communities of Practice to refine role definitions and brainstorm on any necessary additional roles.
+5. Finalize definitions and Create a Master Role [Markdown](https://github.com/hackforla/civic-opportunity/tree/master/roles-1) file for Step 3.
 
 ### Purpose 
 To be able to connect new volunteers with opportunities and to define scope and interest for roles.
