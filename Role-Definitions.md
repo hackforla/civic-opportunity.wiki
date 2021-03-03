@@ -6,35 +6,35 @@
 2. Create [Role Definitions](https://docs.google.com/document/d/1X6d6-Sm_QDQPobiRfqachCSajAOpqRLVUsdCnczhhts/edit#heading=h.1ju3y3vysg9p) document for each Area of Practice (list below):
 ### Product Management
    - Lead Product Manager
-   - Product Manager
-   - Product Owner
-   - Business Analyst
-   - Special Projects Coordinator
+   - [Product Manager](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/product-manager.md)
+   - [Product Owner](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/product-owner.md)
+   - [Business Analyst](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/business-analyst.md)
+   - [Special Projects Coordinator](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/special-projects-coordinator.md)
 ### UX/UI Design
-   - UX Designer
-   - UI Designer
+   - [UX Designer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/ux-designer.md)
+   - [UI Designer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/ui-designer.md)
 ### Research
    - UX Research Lead
-   - UX Researcher
-   - Content Strategist/UX Writer
+   - [UX Researcher](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/ux-researcher.md)
+   - [Content Strategist/UX Writer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/content-strategist-ux-writer.md)
    - Program Designer
    - Community of Practice Lead
 ### Data Science
-   - Data Scientist
-   - Data Analyst
+   - [Data Scientist](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/data-scientist.md)
+   - [Data Analyst](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/data-analyst.md)
 ### Engineering
-   - Front-End Developer
-   - Back-End Developer
-   - Full-Stack Developer
-   - QA Engineer
+   - [Front-End Developer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/front-end-developer.md)
+   - [Back-End Developer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/back-end-developer.md)
+   - [Full-Stack Developer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/full-stack-developer.md)
+   - [QA Engineer](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/qa-engineer.md)
 ### Ops
-   - Data Engineer (Dev Ops)
-   - Database Architect
+   - [Data Engineer (Dev Ops)](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/data-engineer-devops.md)
+   - [Database Architect](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/database-architect.md)
 ### Marketing
-   - Marketing and Communications Director
-   - Marketing and Communications Manager
-   - Marketing and Communications Coordinator
-   - Marketing and Communications Intern
+   - [Marketing and Communications Director](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/marketing-and-communications-director.md)
+   - [Marketing and Communications Manager](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/marketing-and-communications-manager.md)
+   - [Marketing and Communications Coordinator](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/marketing-and-communications-coordinator.md)
+   - [Marketing and Communications Intern](https://github.com/hackforla/civic-opportunity/blob/master/roles-1/marketing-and-communications-intern.md)
 ### Revenue
    - Institutional Giving Manager
    - Individual Giving Manager
