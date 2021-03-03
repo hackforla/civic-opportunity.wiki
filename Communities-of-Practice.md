@@ -16,7 +16,5 @@ Organize all HfLA volunteers information into Docs based on discipline. Create s
 ### Pending Tasks
 - Add/assign team champion or PM 
 
-## Issues
-
 ### Resources
 1. [Community of Practice Home](https://github.com/hackforla/communities-of-practice/blob/main/README.md)
