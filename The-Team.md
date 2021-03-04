@@ -7,3 +7,5 @@
 [Tania Khan](https://hackforla.slack.com/team/U01LF2MSSHG) - Product Designer/Researcher
 
 [Ryan Doria](https://hackforla.slack.com/team/U01K4D68AFN) - Organizational Development Specialist
+
+[Alex Lee](https://hackforla.slack.com/team/U01KDATDLLQ) - Product Manager
