@@ -8,7 +8,7 @@ Additionally we have some other interrelated tracking tools:
 - [OKRs Working Document](https://docs.google.com/spreadsheets/d/15Y3RkkoWC9GPilLF5G8IiS3cLYWs3ZiqtOXp2C--PvM/edit#gid=30376616)
 - [Project Milestones](https://github.com/hackforla/civic-opportunity/milestones)
 
-### Project Initiatives/Steps:
+### Project Initiatives:
 
 ### [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
 ### [Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
