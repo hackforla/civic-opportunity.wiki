@@ -10,12 +10,12 @@ Additionally we have some other interrelated tracking tools:
 
 ### Project Initiatives/Steps:
 
-### Step 1: [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
-### Step 2: [Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
-### Step 3: [Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Pilot-Projects)
-### Step 4: [Recruitment and Partnerships](https://github.com/hackforla/civic-opportunity/wiki/Recruitment-and-Partnerships)
-### Step 5: [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
-### Step 6: [Professional Development Training](https://github.com/hackforla/civic-opportunity/wiki/Professional-Development-Training)
-### Step 7: [Automation Components](https://github.com/hackforla/civic-opportunity/wiki/Automation-Components)
+### [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
+### [Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
+### [Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Pilot-Projects)
+### [Recruitment and Partnerships](https://github.com/hackforla/civic-opportunity/wiki/Recruitment-and-Partnerships)
+### [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
+### [Professional Development Training](https://github.com/hackforla/civic-opportunity/wiki/Professional-Development-Training)
+### [Automation Components](https://github.com/hackforla/civic-opportunity/wiki/Automation-Components)
 
 ## For our brigade wide deliverables, please see our [Output Page](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
