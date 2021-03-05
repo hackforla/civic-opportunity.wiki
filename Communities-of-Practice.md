@@ -20,8 +20,10 @@ Establish a discussion forum for each role discipline in the form of a weekly/bi
 8. Establish a cadence of regular meet days/times for CoP meetings 
 9. Create a Community of Practice Roster document to document and understand active users and roles within HfLA.
 10. Develop a Google Form Survey to gauge participant satisfaction level and CoP effectiveness based on initial goals/purpose.
-11. Social the survey to volunteers once they have completed 1 of CoP participation
+11. Socialize the survey to volunteers once they have completed 1 of CoP participation
 12. Iterate CoP structure based on volunteer experience pain points.
+
+ADD "COMING SOON" SECTION
 
 ### Purpose 
 To provide education, awareness and camaraderie amongst organization volunteers.
