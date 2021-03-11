@@ -6,11 +6,12 @@ This approach will be tiered into both **Internal** and **External** strategies.
  
 ### Internal:
 1. Create a streamlined process for recruiting volunteers into Hack for LA.
-2. Set volunteer recruitment goals to track metrics over time (ex: Focus on acquisition, retention, engagement, etc.) Establish desired outcomes with timelines.
-3. Develop outreach messaging templates that can be documented and used for all individual role recruitment efforts. See [Issue #124](https://github.com/hackforla/civic-opportunity/issues/124).
-4. Identify pipeline networks for volunteer recruitment. This should be done for each discipline and should include but not be limited to the following social platforms: LinkedIn, Slack, Facebook
-5. Create a [Guide](https://docs.google.com/document/d/1C4py2RaRYwLLrAy7kaVqwY9Q9kbjq3_7KeMGjZmgDxQ/edit) to document the creation of a Recruitment Pipeline Form.
-6. Create Pipeline Forms, Response Sheets and Messaging documents for all disciplines:
+2. Research [Diversity Personas](https://docs.google.com/document/d/1c4kDdtmAX_DCwuDK4JwfIMatdEojXIIZDO16ins0qW4/edit#heading=h.tbpa0jgv4np1) in order to focus efforts as concisely as possible. We must know what we mean when we say, "We want to increase diversity within our organization." This must be clearly defined so we can be intentional.
+3. Set volunteer recruitment goals to track metrics over time (ex: Focus on acquisition, retention, engagement, increased diversity etc.) Establish desired outcomes with timelines.
+4. Develop outreach messaging templates that can be documented and used for all individual role recruitment efforts. See [Issue #124](https://github.com/hackforla/civic-opportunity/issues/124).
+5. Identify pipeline networks for volunteer recruitment. This should be done for each discipline and should include but not be limited to the following social platforms: LinkedIn, Slack, Facebook
+6. Create a [Guide](https://docs.google.com/document/d/1C4py2RaRYwLLrAy7kaVqwY9Q9kbjq3_7KeMGjZmgDxQ/edit) to document the creation of a Recruitment Pipeline Form.
+7. Create Pipeline Forms, Response Sheets and Messaging documents for all disciplines:
 - **UI/UX**
   - [UI/UX Pipeline Form](https://docs.google.com/forms/d/e/1FAIpQLSfB7lBSeYMhN8EBS46qdAVnd7N5Ocx5lPEwEvu9Gfl7bLbACA/viewform)
   - [UI/UX Pipeline Response Sheet](https://docs.google.com/spreadsheets/d/1TuDelZ_pCg1pc9murZaYMsnv7CgEwXvoVtH5Jkt32XM/edit#gid=0)
@@ -39,8 +40,8 @@ This approach will be tiered into both **Internal** and **External** strategies.
   - [Fundraising Pipeline Form](https://docs.google.com/forms/d/10Y_e1Zmt_PqoDk9P2NCnbGmKOfS2t0m4sETg_lthh2k/edit)
   - [Fundraising Pipeline Response Sheet](https://docs.google.com/spreadsheets/d/1Q1YyP_8sSBFBSfzEN66MS6TvJ6PR2HtmpnhfCk7sKpE/edit#gid=1826441577)
   - Fundraising Messaging Doc
-7. Use the Forms to track recruitment efforts against initial project goals.
-8. Iterate the process as necessary based on effectiveness (Are we retaining talent? Are we seeing growth in onboarding engagement? What networks seem to yield the most productive volunteers? etc.)
+8. Use the Forms to track recruitment efforts against initial project goals.
+9. Iterate the process as necessary based on effectiveness (Are we retaining talent? Are we seeing growth in onboarding engagement? What networks seem to yield the most productive volunteers? etc.)
 
 ### External:
 1. Review areas of development focus in our [Project Mission](https://github.com/hackforla/civic-opportunity/blob/master/Civic_Opportunity_Project_OnePage.pdf) and evaluate alignment with internal resources.
