@@ -32,11 +32,11 @@ This approach will be tiered into both **Internal** and **External** strategies.
   - Product Messaging Doc
 - **Marketing**
   - [Marketing Pipeline Form](https://docs.google.com/forms/d/e/1FAIpQLScDrgJHndp48GUbbpj4mlkbqYM0nuaU0Rr6WojKCXM9k9iNNA/viewform)
-  - Marketing Pipeline Response Sheet
-  - Marketing Messaging Doc
+  - [Marketing Pipeline Response Sheet](https://docs.google.com/spreadsheets/d/19VBho1i-3kmteCUy-T0SsMu2NdblOblI_s2cVRxdC8U/edit#gid=1886028946)
+  - [Marketing Messaging Doc](https://docs.google.com/document/d/1QM8FfScmqUixykckXmB2qG5Y3jY6Tpp_2dDXt8Ez4gA/edit)
 - **Fundraising**
-  - Fundraising Pipeline Form
-  - Fundraising Pipeline Response Sheet
+  - [Fundraising Pipeline Form](https://docs.google.com/forms/d/10Y_e1Zmt_PqoDk9P2NCnbGmKOfS2t0m4sETg_lthh2k/edit)
+  - [Fundraising Pipeline Response Sheet](https://docs.google.com/spreadsheets/d/1Q1YyP_8sSBFBSfzEN66MS6TvJ6PR2HtmpnhfCk7sKpE/edit#gid=1826441577)
   - Fundraising Messaging Doc
 
 ### External:
