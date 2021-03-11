@@ -2,7 +2,7 @@
 **There are many organizations willing to offer professional services to the non-profit tech sector. Leveraging these partners will allow us to scale marketability and gain exposure to a vast diverse talent pool. We want to work on external recruiting efforts in tandem with our internal recruiting process. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+recruitment+and+partnerships%22) for list of issues related to this initiative.**
 
 ### How? 
-This approach will be tiered into both Internal and External strategies. 
+This approach will be tiered into both **Internal** and **External** strategies. 
  
 ### Internal:
 1. Create a streamlined process for recruiting volunteers into Hack for LA.
@@ -10,31 +10,31 @@ This approach will be tiered into both Internal and External strategies.
 3. Identify pipeline networks for volunteer recruitment. This should be done for each discipline and should include but not be limited to the following social platforms: LinkedIn, Slack, Facebook
 4. Create a [Guide](https://docs.google.com/document/d/1C4py2RaRYwLLrAy7kaVqwY9Q9kbjq3_7KeMGjZmgDxQ/edit) to document the creation of a Recruitment Pipeline Form.
 5. Create Pipeline Forms, Response Sheets and Messaging documents for all disciplines:
-- UI/UX
+- **UI/UX**
   - UI/UX Pipeline Form
   - UI/UX Pipeline Response Sheet
   - UI/UX Messaging Doc
-- Data Science
+- **Data Science**
   - Data Science Pipeline Form
   - Data Science Pipeline Response Sheet
   - Data Science Messaging Doc
-- Development
+- **Development**
   - Development Pipeline Form
   - Development Pipeline Response Sheet
   - Development Messaging Doc
-- Ops
+- **Ops**
   - Ops Pipeline Form
   - Ops Pipeline Response Sheet
   - Ops Messaging Doc
-- Product
+- **Product**
   - Product Pipeline Form
   - Product Pipeline Response Sheet
   - Product Messaging Doc
-- Marketing
+- **Marketing**
   - Marketing Pipeline Form
   - Marketing Pipeline Response Sheet
   - Marketing Messaging Doc
-- Fundraising
+- **Fundraising**
   - Fundraising Pipeline Form
   - Fundraising Pipeline Response Sheet
   - Fundraising Messaging Doc
