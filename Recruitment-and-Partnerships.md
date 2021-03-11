@@ -63,7 +63,7 @@ To promote a broader awareness of the HfLA brand while leveraging external resou
 Some organizations will be able to assist us with our volunteer pipeline. The goal is to set up an automated system to streamline this effort. We will also partner with external groups to host seminars/workshops on career development.
 
 ### Lift
-Identify our specific needs and target organizations that can assist align with our mission (Milestone: Product Requirements Gathering - Issue #72)
+Identify our specific needs and target organizations that can assist align with our mission. Progress for this effort can be tracked in misc Issues under the [Product Requirements Gathering Milestone](https://github.com/hackforla/civic-opportunity/milestone/7).
 
 ### Pending Tasks
 - Add/assign team champion or PM 
