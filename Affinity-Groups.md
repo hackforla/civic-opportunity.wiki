@@ -3,6 +3,16 @@
 
 ### How? 
 Provide channels for volunteers to connect with like-minded peers with similar shared experiences/lifestyles.
+1. Create a clear intent/purpose around what Affinity Groups in Hack for LA should represent and seek to accomplish.
+2. Identify potential groups of interest (focusing on underrepresented populations):
+- Black in Tech
+- Latinos in Tech
+- Veterans in Tech
+- Women in Tech
+- Parents in Tech
+- LGBTQ in Tech
+3. Create a [Draft for Google Form Questions](https://docs.google.com/document/d/1fUcVXsA7Yw7gs79hMrPuMgL1LIqLoBgAxm7_HixP1Xg/edit) for feedback before finalizing outreach. This will seek to gauge overall organization interest.
+4. Create necessary Slack Groups and publicize (We probably don't need to create Communities of Practice for these, but rather just them exist as Slack support channels?)
 
 ### Purpose 
 To empower all volunteers with value by promoting an environment for inclusiveness.
