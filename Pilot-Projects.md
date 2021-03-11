@@ -22,7 +22,7 @@ To create a standard process throughout the organization for getting projects st
 Once someone starts a new project, they will be able to use the templates created in this initiative to push forward with limited guidance. This will save time and keep everyone moving at an agile pace.
 
 ### Lift
-We will beta test and gather data on several Pilot Projects. The ones with the most success will then be built upon and implemented into standardization (See Pilot Milestones [here](https://github.com/hackforla/civic-opportunity/milestones), and Template ideas [here](https://github.com/hackforla/civic-opportunity/milestone/1))
+We will beta test and gather data on several Pilot Projects. The ones with the most success will then be built upon and implemented into standardization (See Pilot Milestones [here](https://github.com/hackforla/civic-opportunity/milestones), and Template ideas [here](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+template))
 
 ### Pending Tasks
 - Add/assign team champion or PM 
