@@ -13,3 +13,4 @@ Our goal is to equip participants with the resources, exposure and toolsets to e
 
 ## Project One Sheet
 You can access our [Project One-Sheet here](https://github.com/hackforla/civic-opportunity/blob/master/Civic_Opportunity_Project_OnePage.pdf)
+### Keeping the One Sheet up to date
