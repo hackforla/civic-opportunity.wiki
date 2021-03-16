@@ -15,4 +15,7 @@
 ## Information
 [Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
 
+## Social Media
+[Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
+
 Glossary (in progress)
