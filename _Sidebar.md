@@ -8,6 +8,7 @@
 
 ## Our Process
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
+[Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
 
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
