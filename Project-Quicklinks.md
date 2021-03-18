@@ -31,3 +31,11 @@ See all quicklinks for the Civic Opportunity Project here for your reference:
 - [Data Analyst](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+data+analyst%22)
 - [Data Scientist](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+data+scientist%22)
 
+### Project Documents
+- [Figma Project Logo File](https://www.figma.com/file/ROnzMyb5fgjYp058Po81Y4/Civic-Opportunity?node-id=0%3A1)
+- [Project Recruiting Current Needs spreadsheet](https://docs.google.com/spreadsheets/d/1xnrwTL4kCFhecLQmXwFWVPyWjgc3DC6aQYWq8ZF_QDI/edit#gid=0) 
+- [Roles Definition for Civic Opportunity Project-HfLA Team](https://docs.google.com/document/d/1e4P8B-27sBBeicBVJULGrJedTU0IWjj_mZaXri5XN_w/edit)
+- [Civic Opportunity ReadMe](https://github.com/hackforla/civic-opportunity/blob/master/README.md)
+- [Civic Opportunity One-Sheet pdf](https://github.com/hackforla/civic-opportunity/blob/master/Civic_Opportunity_Project_OnePage.pdf)
+- [Civic Opportunity One-Sheet edit](https://docs.google.com/document/d/1E4JIMNX9GgD_VcLqcnJCmR8kCnVi1GmgKCoKH9H71Cs/edit#)
+- [Civic Opportunity Project OKRs](https://docs.google.com/spreadsheets/d/15Y3RkkoWC9GPilLF5G8IiS3cLYWs3ZiqtOXp2C--PvM/edit#gid=30376616)
