@@ -15,6 +15,8 @@
 
 [Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Pilot-Projects)
 
+[Recruitment and Partnerships](https://github.com/hackforla/civic-opportunity/wiki/Recruitment-and-Partnerships)
+
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
