@@ -10,5 +10,8 @@ The Communities of Practice are now set up for most Hack for LA role categories.
 ### [Google Form Templates](https://drive.google.com/drive/folders/1Xs45jBcs6gTZazkxN00yLejzGFp26AkH)
 All internal and external outreach for every project should have developed language/messaging and Form design guideline templates. We've started to track some of this for each organization discipline as well. Also see [Civic Opportunity Project Communications Guide for Document Creation](https://docs.google.com/presentation/d/1tf7VWYRNl7E_YSIekdMj-fsKEEp_Ji-xY-w2K6KqKv0/edit)
 
+### [Special Projects](https://github.com/hackforla/civic-opportunity/issues/30)
+Hack for LA is undergoing several Special Project efforts in order to streamline various processes and quickly test out strategy methods. These findings will ultimately inform how the organization decides to structure and scale in a more formalized manner.
+
 ### [Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
 Check out what we're up to on your favorite social media sites!
