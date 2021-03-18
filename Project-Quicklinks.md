@@ -12,6 +12,11 @@ See all quicklinks for the Civic Opportunity Project here for your reference:
 - [Pilot: LinkedIn](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+LinkedIn%22)
 - [Pilot: Special Projects](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+Special+Projects%22)
 - [Pilot: Specific Role Recruitment](https://github.com/hackforla/civic-opportunity/milestone/9)
+
+### Role Recruitment Forms
+- [Edit UX Interest Form](https://docs.google.com/forms/d/1r0jFVlVfp8DeARc1LOpXip5WMxXvm5t40pn9p9sgvKQ/edit) | [Share Form](https://forms.gle/KGnyFbneG3HVVqp3A)
+- [Edit Marketing Form](https://docs.google.com/forms/d/12Iw9RDpa6_DEBVXLhxJMd3Iy7M7rQ2ykTc-XzFQIM2g/edit?usp=sharing) | [Share Form](https://docs.google.com/forms/d/e/1FAIpQLSceuQ7Ego657mLimqAhHgeOQCWhlPngDGbg0NzL_XX_j9bVIA/viewform)
+- [Edit Product/Project Management Form](https://docs.google.com/forms/d/1eI0_zALzNGYAw7kBLrvZVGL-8w-NVmY5T4L6gCbuJjQ/edit) | [Share Form](https://docs.google.com/forms/d/e/1FAIpQLSem_E3RNQClghm8noHfnEUtwNJaim391MTtxs80zqHA-HCiCg/viewform?usp=sf_link)
 - [Pilot: Affinity Groups](https://github.com/hackforla/civic-opportunity/milestone/10)
 
 ### Issues by Role
