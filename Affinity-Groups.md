@@ -21,7 +21,7 @@ To empower all volunteers with value by promoting an environment for inclusivene
 Volunteers will be presented with the option to join various Slack groups in order to talk through certain issues, experiences, barriers, etc with others with similar backgrounds. Sometimes the best advice can come from someone who has walked in your shoes.
 
 ### Lift
-Survey the HfLA network to gauge interest in Affinity Groups and gather feedback on the ones that might have the most success/use. Create forums for the selected groups to spark interaction and support (Reference [Issue #73](https://github.com/hackforla/civic-opportunity/issues/73)).
+Survey the HfLA network to gauge interest in Affinity Groups and gather feedback on the ones that might have the most success/use. Create forums for the selected groups to spark interaction and support. Progress for this effort will be tracked in this [Milestone](https://github.com/hackforla/civic-opportunity/milestone/10) (Reference [Issue #73](https://github.com/hackforla/civic-opportunity/issues/73)).
 
 ### Pending Tasks
 - Add/assign team champion or PM 
