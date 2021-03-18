@@ -19,6 +19,8 @@
 
 [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
 
+[Professional Development Training](https://github.com/hackforla/civic-opportunity/wiki/Professional-Development-Training)
+
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
