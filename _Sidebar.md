@@ -13,6 +13,8 @@
 
 [Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
 
+[Pilot Projects](https://github.com/hackforla/civic-opportunity/wiki/Pilot-Projects)
+
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
