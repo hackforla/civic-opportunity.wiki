@@ -21,6 +21,8 @@
 
 [Professional Development Training](https://github.com/hackforla/civic-opportunity/wiki/Professional-Development-Training)
 
+[Automation Components](https://github.com/hackforla/civic-opportunity/wiki/Automation-Components)
+
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
