@@ -28,6 +28,8 @@
 
 [Special Projects](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)
 
+[Project Guides](https://github.com/hackforla/civic-opportunity/wiki/Project-Guides)
+
 ## Information
 [Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
 
