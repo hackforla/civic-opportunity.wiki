@@ -11,6 +11,8 @@
 
 [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
 
+[Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
+
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
