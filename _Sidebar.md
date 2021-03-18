@@ -11,7 +11,7 @@
 
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
-[Special Projects]
+[Special Projects](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)
 
 ## Information
 [Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
