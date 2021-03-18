@@ -16,12 +16,14 @@ Establish a discussion forum for each role discipline in the form of a weekly/bi
    - [Data Science](https://github.com/hackforla/data-science)
    - [Revenue](https://github.com/hackforla/revenue)
    - [Engineering](https://github.com/hackforla/engineering)
-7. Identify HfLA volunteers that are interested in being Community of Practice Leads (this person is responsible for running each meeting).
-8. Establish a cadence of regular meet days/times for CoP meetings 
-9. Create a Community of Practice Roster document to document and understand active users and roles within HfLA.
-10. Develop a Google Form Survey to gauge participant satisfaction level and CoP effectiveness based on initial goals/purpose.
-11. Socialize the survey to volunteers once they have completed 1 of CoP participation
-12. Iterate CoP structure based on volunteer experience pain points.
+7. Build a Community of Practice onboarding process and workflow that is catered to each role category.
+   - Reference [Issue #142](https://github.com/hackforla/civic-opportunity/issues/142#issuecomment-798937671) to track the process development of the UX/UI onboarding experience. 
+8. Identify HfLA volunteers that are interested in being Community of Practice Leads (this person is responsible for running each meeting).
+9. Establish a cadence of regular meet days/times for CoP meetings 
+10. Create a Community of Practice Roster document to document and understand active users and roles within HfLA.
+11. Develop a Google Form Survey to gauge participant satisfaction level and CoP effectiveness based on initial goals/purpose.
+12. Socialize the survey to volunteers once they have completed 1 of CoP participation
+13. Iterate CoP structure based on volunteer experience pain points.
 
 ADD "COMING SOON" SECTION
 
