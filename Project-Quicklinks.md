@@ -7,7 +7,8 @@ See all quicklinks for the Civic Opportunity Project here for your reference:
 - [3 - Continuous](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%223+-+Continuous%22)
 - [4 - Product Requirements Gathering](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%224+-+Product+Requirements+Gathering%22)
 - [Design MVP](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Design+MVP%22)
-  **Pilots**
+
+  ### Pilots
 - [Pilot: LinkedIn](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+LinkedIn%22)
 - [Pilot: Special Projects](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+Special+Projects%22)
 - [Pilot: Specific Role Recruitment](https://github.com/hackforla/civic-opportunity/milestone/9)
