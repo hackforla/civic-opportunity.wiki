@@ -15,7 +15,7 @@
 ## Information
 [Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
 
-[Quicklinks]
+[Project Quicklinks](https://github.com/hackforla/civic-opportunity/wiki/Project-Quicklinks)
 
 ## Social Media
 [Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
