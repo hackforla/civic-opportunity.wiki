@@ -35,7 +35,7 @@
 
 [Project Quicklinks](https://github.com/hackforla/civic-opportunity/wiki/Project-Quicklinks)
 
+[Glossary] (in progress)
+
 ## Social Media
 [Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
-
-Glossary (in progress)
