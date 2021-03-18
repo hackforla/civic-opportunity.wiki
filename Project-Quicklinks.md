@@ -33,9 +33,18 @@ See all quicklinks for the Civic Opportunity Project here for your reference:
 
 ### Project Documents
 - [Figma Project Logo File](https://www.figma.com/file/ROnzMyb5fgjYp058Po81Y4/Civic-Opportunity?node-id=0%3A1)
+- [Miro Board](https://miro.com/app/board/o9J_lUHfQZ8=/)
 - [Project Recruiting Current Needs spreadsheet](https://docs.google.com/spreadsheets/d/1xnrwTL4kCFhecLQmXwFWVPyWjgc3DC6aQYWq8ZF_QDI/edit#gid=0) 
 - [Roles Definition for Civic Opportunity Project-HfLA Team](https://docs.google.com/document/d/1e4P8B-27sBBeicBVJULGrJedTU0IWjj_mZaXri5XN_w/edit)
 - [Civic Opportunity ReadMe](https://github.com/hackforla/civic-opportunity/blob/master/README.md)
 - [Civic Opportunity One-Sheet pdf](https://github.com/hackforla/civic-opportunity/blob/master/Civic_Opportunity_Project_OnePage.pdf)
 - [Civic Opportunity One-Sheet edit](https://docs.google.com/document/d/1E4JIMNX9GgD_VcLqcnJCmR8kCnVi1GmgKCoKH9H71Cs/edit#)
 - [Civic Opportunity Project OKRs](https://docs.google.com/spreadsheets/d/15Y3RkkoWC9GPilLF5G8IiS3cLYWs3ZiqtOXp2C--PvM/edit#gid=30376616)
+- [Civic Opportunity Project Initiatives](https://docs.google.com/document/d/1s1ZiPiepMi-VEYKqoa93kP8STUnDKCt9LMnF1CXMTTw/edit#)
+- [Civic Opportunity Initial Issues](https://docs.google.com/spreadsheets/d/1KfBKuUojgSZRMsNcsrEN7x88qVc8dcY-uuwebcZAEB8/edit#gid=900068061)
+- [Civic Opportunity Project Interest Form](https://docs.google.com/forms/d/1X8Rl_tb0VGvN6qJhty_doY7HtWhCVuxUn2Jm_N9LQbw/edit)
+
+### Organization Documents
+- [General Role Definitions HfLA](https://docs.google.com/document/d/1X6d6-Sm_QDQPobiRfqachCSajAOpqRLVUsdCnczhhts/edit#heading=h.f6g64u7ve5i6)
+- [Marketing Role Definitions](https://docs.google.com/document/d/1SQvBa8ctXJO78_ryiY5ejIBE3V7PDfA5n9A66j-3Ars/edit#)
+- [Volunteer Match Job Posting Questions](https://docs.google.com/document/d/16EKuUwxIk1v5gVCPs-R21I5h7yCZKfAdoTCTIZnAtGQ/edit)
