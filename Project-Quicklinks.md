@@ -2,10 +2,10 @@
 See all quicklinks for the Civic Opportunity Project here for your reference. The [Team Google Drive](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ) is also being utilized to document project team records:
 
 ### Project Milestones 
-- [1 - Initial Project Setup](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%221+-+Initial+Project+Setup%22)
-- [2 - Standards Creation](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%222+-+Standards+Creation%22)
-- [3 - Continuous](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%223+-+Continuous%22)
-- [4 - Product Requirements Gathering](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%224+-+Product+Requirements+Gathering%22)
+- [Initial Project Setup](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%221+-+Initial+Project+Setup%22)
+- [Standards Creation](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%222+-+Standards+Creation%22)
+- [Continuous](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%223+-+Continuous%22)
+- [Product Requirements Gathering](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%224+-+Product+Requirements+Gathering%22)
 - [Design MVP](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Design+MVP%22)
 
   ### Pilots
