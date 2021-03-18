@@ -17,6 +17,8 @@
 
 [Recruitment and Partnerships](https://github.com/hackforla/civic-opportunity/wiki/Recruitment-and-Partnerships)
 
+[Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
+
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
