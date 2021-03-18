@@ -6,3 +6,6 @@ Hack for LA roles have been developed and defined over time as the organization 
 ### [Communities of Practice](https://github.com/hackforla/communities-of-practice)
 
 The Communities of Practice 
+
+### [Google Form Templates](https://drive.google.com/drive/folders/1Xs45jBcs6gTZazkxN00yLejzGFp26AkH)
+All internal and external outreach for every project should have developed language/messaging and Form design guideline templates. We've started to track some of this for each organization discipline as well. Also see [Civic Opportunity Project Communications Guide for Document Creation](https://docs.google.com/presentation/d/1tf7VWYRNl7E_YSIekdMj-fsKEEp_Ji-xY-w2K6KqKv0/edit)
