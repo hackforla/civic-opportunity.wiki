@@ -11,7 +11,8 @@ Our goal is to equip participants with the resources, exposure and toolsets to e
 - Bringing diversity of representation and perspective to the technology sector.
 - Documenting the experience process and ultimately providing an industry-wide software that can be streamlined, scaled and replicated.
 
-## Keeping the One Sheet up to date
+## Project One-Sheet
+### Keeping the One-Sheet up to date:
 - The Project One Sheet should be revisited at least once quarterly and updated accordingly by the Product Manager
 - Please ensure that all versions of the One Sheet are filed and saved in the [Project Team Google Drive](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ)
 - [Project One-Sheet Edit](https://docs.google.com/document/d/1E4JIMNX9GgD_VcLqcnJCmR8kCnVi1GmgKCoKH9H71Cs/edit)
