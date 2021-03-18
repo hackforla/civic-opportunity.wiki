@@ -10,6 +10,8 @@ See all quicklinks for the Civic Opportunity Project here for your reference:
   ### Pilots
 - [Pilot: LinkedIn](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+LinkedIn%22)
 - [Pilot: Special Projects](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+Special+Projects%22)
+- [Pilot: Specific Role Recruitment](https://github.com/hackforla/civic-opportunity/milestone/9)
+- [Pilot: Affinity Groups](https://github.com/hackforla/civic-opportunity/milestone/10)
 
 ### Issues by Role
 - [Partner Management](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+partner+management%22)
