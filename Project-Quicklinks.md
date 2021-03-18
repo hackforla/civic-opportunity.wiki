@@ -1,6 +1,16 @@
 ## Project Quicklinks
 See all quicklinks for the Civic Opportunity Project here for your reference:
 
+### Project Milestones 
+- [1 - Initial Project Setup](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%221+-+Initial+Project+Setup%22)
+- [2 - Standards Creation](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%222+-+Standards+Creation%22)
+- [3 - Continuous](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%223+-+Continuous%22)
+- [4 - Product Requirements Gathering](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%224+-+Product+Requirements+Gathering%22)
+- [Design MVP](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Design+MVP%22)
+  ### Pilots
+- [Pilot: LinkedIn](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+LinkedIn%22)
+- [Pilot: Special Projects](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%22Pilot%3A+Special+Projects%22)
+
 ### Issues by Role
 - [Partner Management](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+partner+management%22)
 - [Product Management](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+product+management%22)
