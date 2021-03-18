@@ -7,14 +7,14 @@ Reference additional documentation for all Special Projects in the [Team Google 
 - [GA Modeling Analysis](https://github.com/hackforla/civic-opportunity/issues/35)
 - [Collabathon](https://github.com/hackforla/civic-opportunity/issues/36)
 - [Templates](https://github.com/hackforla/civic-opportunity/issues/37)
-- [BOP management](https://github.com/hackforla/civic-opportunity/issues/38)
+- [BOP Management](https://github.com/hackforla/civic-opportunity/issues/38)
 - [Medium Article (Heart)](https://github.com/hackforla/civic-opportunity/issues/39) 
-- Revise GYR documents #40 
-- Target list (areas of partnership: WHO,Cedars, Census, BID) #41 
-- Structured Data Cohort Book List #42 
-- Berlin - Racial Justice #43 
-- Cfa Tech Support hosting recruitment #44 
-- Emoji taxonomy badge project #45 
-- Communities of Practice (UX and Product) #46 
-- Nodoch (code for california) #47 
-- Western Regional call #48 
+- [Revise GYR documents](https://github.com/hackforla/civic-opportunity/issues/41)
+- [Target List (Areas of Partnership: WHO, Cedars, Census, BID)](https://github.com/hackforla/civic-opportunity/issues/41)
+- [Structured Data Cohort Book List](https://github.com/hackforla/civic-opportunity/issues/42)
+- [Berlin - Racial Justice](https://github.com/hackforla/civic-opportunity/issues/43)
+- [Cfa Tech Support Hosting Recruitment](https://github.com/hackforla/civic-opportunity/issues/44)
+- [Emoji Taxonomy Badge Project](https://github.com/hackforla/civic-opportunity/issues/45)
+- [Communities of Practice] (UX and Product)](https://github.com/hackforla/civic-opportunity/issues/46)
+- [Nodoch (Code for California)](https://github.com/hackforla/civic-opportunity/issues/47)
+- [Western Regional Call](https://github.com/hackforla/civic-opportunity/issues/48)
