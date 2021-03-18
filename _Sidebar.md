@@ -9,11 +9,9 @@
 ## Our Process
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 
-## Special Projects
-[Special Projects](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)
-
 ## Our Output
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
+[Special Projects]
 
 ## Information
 [Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
