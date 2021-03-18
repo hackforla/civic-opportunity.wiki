@@ -31,6 +31,10 @@ See all quicklinks for the Civic Opportunity Project here for your reference. Th
 - [Data Analyst](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+data+analyst%22)
 - [Data Scientist](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+data+scientist%22)
 
+### Project Guides
+- [Civic Opportunity Project Communications Guide for Document Creation](https://docs.google.com/presentation/d/1tf7VWYRNl7E_YSIekdMj-fsKEEp_Ji-xY-w2K6KqKv0/edit)
+- [Guide: Create Recruitment Pipeline Form and Response Sheet](https://docs.google.com/document/d/1C4py2RaRYwLLrAy7kaVqwY9Q9kbjq3_7KeMGjZmgDxQ/edit)
+
 ### Project Documents
 - [Figma Project Logo File](https://www.figma.com/file/ROnzMyb5fgjYp058Po81Y4/Civic-Opportunity?node-id=0%3A1)
 - [Miro Board](https://miro.com/app/board/o9J_lUHfQZ8=/)
