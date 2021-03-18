@@ -15,6 +15,6 @@ Reference additional documentation for all Special Projects in the [Team Google 
 - [Berlin - Racial Justice](https://github.com/hackforla/civic-opportunity/issues/43)
 - [Cfa Tech Support Hosting Recruitment](https://github.com/hackforla/civic-opportunity/issues/44)
 - [Emoji Taxonomy Badge Project](https://github.com/hackforla/civic-opportunity/issues/45)
-- [Communities of Practice] (UX and Product)](https://github.com/hackforla/civic-opportunity/issues/46)
+- [Communities of Practice (UX and Product)](https://github.com/hackforla/civic-opportunity/issues/46)
 - [Nodoch (Code for California)](https://github.com/hackforla/civic-opportunity/issues/47)
 - [Western Regional Call](https://github.com/hackforla/civic-opportunity/issues/48)
