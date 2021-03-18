@@ -1,1 +1,3 @@
 ALL PROJECT GUIDES SHOULD BE LINKED HERE FOR EASY REFERENCE
+
+As we define the necessary steps in each Milestone, it is crucial to document the process as we go. This includes tracking all successful efforts as well as failures. Once we iterate and refine, we can create Guides to help others on different projects with the same upcoming tasks. See Civic Opportunity Project Communications Guide for Document Creation.
