@@ -34,6 +34,7 @@ See all quicklinks for the Civic Opportunity Project here for your reference. Th
 ### Project Documents
 - [Figma Project Logo File](https://www.figma.com/file/ROnzMyb5fgjYp058Po81Y4/Civic-Opportunity?node-id=0%3A1)
 - [Miro Board](https://miro.com/app/board/o9J_lUHfQZ8=/)
+- [UXR Process Document](https://docs.google.com/document/d/10IibGu7sJGZtmKyZR6sfZF20vU-1YiniIKGGZ5KOvwk/edit#heading=h.ol0ukury6xpz)
 - [Roles Definition for Civic Opportunity Project-HfLA Team](https://docs.google.com/document/d/1e4P8B-27sBBeicBVJULGrJedTU0IWjj_mZaXri5XN_w/edit)
 - [Civic Opportunity ReadMe](https://github.com/hackforla/civic-opportunity/blob/master/README.md)
 - [Civic Opportunity One-Sheet pdf](https://github.com/hackforla/civic-opportunity/blob/master/Civic_Opportunity_Project_OnePage.pdf)
