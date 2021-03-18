@@ -1,5 +1,5 @@
 ## Project Quicklinks
-See all quicklinks for the Civic Opportunity Project here for your reference:
+See all quicklinks for the Civic Opportunity Project here for your reference. The [Team Google Drive](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ) is also being utilized to document team records:
 
 ### Project Milestones 
 - [1 - Initial Project Setup](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=milestone%3A%221+-+Initial+Project+Setup%22)
