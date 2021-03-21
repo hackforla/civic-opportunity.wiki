@@ -6,6 +6,8 @@
 
 [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team)
 
+[Project Issues](https://github.com/hackforla/civic-opportunity/wiki/Project-Issues)
+
 ## Our Process
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 
