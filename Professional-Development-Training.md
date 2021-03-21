@@ -2,7 +2,9 @@
 **Many volunteers come into Hack for LA looking for insight on eventual job transition preparation. Although the development of technical skills is crucial to the competitive workforce, understanding how to leverage networks, and how to prepare for interviews and resumes will also be necessary for candidate success for life after HfLA. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+professional+dev+training%22) for list of issues related to this initiative.**
 
 ### How? 
-Provide resume and LinkedIn review as well as interview preparation
+1. Identify areas of professional development that HfLA seeks to enhance for its volunteers. Ensure that these values are aligned with the Civic Opportunity Project One-Sheet and OKRs.
+2. Do an internal survey to the organization to understand what kinds of expertise people within HfLA currently possess (resume writing, LinkedIn curation, interview preparation etc). This survey should also confirm the areas of development that our volunteers would ultimately like to attain/refine. 
+3. Identify HfLA volunteers that would like to host workshops on career development. Develop formatting and timing as ideas are refined.
 
 ### Purpose 
 To equip our volunteers with the skills needed to succeed in the tech space after transitioning from HfLA
