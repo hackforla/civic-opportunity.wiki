@@ -13,7 +13,7 @@ Each team member will have the opportunity to work on and/or create [Project Iss
 - [UX Research](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+ux+research%22+)
 - [Research](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+research%22+)
 - [UX Design](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+ux+designer%22)
-- [UI Design[(https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+ui+designer%22)
+- [UI Design](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+ui+designer%22)
 - [Content Strategist/Writer](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+content+strategist%2Fwriter%22+)
 - [Front-End Developer](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+front-end+developer%22+)
 - [Back-End Developer](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aissue+is%3Aopen+label%3A%22role%3A+back-end+developer%22+)
