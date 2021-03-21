@@ -4,7 +4,7 @@
 ### How? 
 Create project strategy templates that can be used for all HfLA projects.
 1. Identify initial organizational concepts that can be tested via the creation of a Pilot:
-- [Affinity Groups](https://github.com/hackforla/civic-opportunity/milestone/10)
+- [Affinity Groups](https://github.com/hackforla/civic-opportunity/milestone/10) (also see [Wiki Project Page](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)).
 - [Special Projects](https://github.com/hackforla/civic-opportunity/milestone/2) (also see [Wiki Project Page](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)).
 - [Specific Role Recruitment](https://github.com/hackforla/civic-opportunity/milestone/9)
 - [LinkedIn](https://github.com/hackforla/civic-opportunity/milestone/8)
