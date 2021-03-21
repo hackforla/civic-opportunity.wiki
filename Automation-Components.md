@@ -1,3 +1,6 @@
+**IN PROGRESS. THIS SCOPE STILL NEEDS TO BE MORE DEFINED.**
+
+
 ## Overview
 **The culmination of the Civic Opportunity Project will result in the creation of a less manual journey candidate process for volunteers. Each step will be evaluated for potential automation capacity and implemented based on a value/lift exercise. See [Project Board](https://github.com/hackforla/civic-opportunity/issues?q=is%3Aopen+is%3Aissue+label%3A%22initiative%3A+automation+components%22) for list of issues related to this initiative.**
 
