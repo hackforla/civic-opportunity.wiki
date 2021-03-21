@@ -5,6 +5,7 @@
 1. Identify areas of professional development that HfLA seeks to enhance for its volunteers. Ensure that these values are aligned with the Civic Opportunity Project One-Sheet and OKRs.
 2. Do an internal survey to the organization to understand what kinds of expertise people within HfLA currently possess (resume writing, LinkedIn curation, interview preparation etc). This survey should also confirm the areas of development that our volunteers would ultimately like to attain/refine. 
 3. Identify HfLA volunteers that would like to host workshops on career development. Develop formatting and timing as ideas are refined.
+4. Document and develop slide decks that can be used throughout each volunteer cohort.
 
 ### Purpose 
 To equip our volunteers with the skills needed to succeed in the tech space after transitioning from HfLA
