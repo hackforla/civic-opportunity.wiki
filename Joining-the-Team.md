@@ -34,6 +34,9 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 If you are looking to join another project immediately, you can check out other projects staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
 
+### Tackling a Project Issue
+Once you feel like you have a good grasp on what we are trying to accomplish with the project, let your PM know that you are ready to take on your first issue! For a list of open project issues, please review the [Project Issues](https://github.com/hackforla/civic-opportunity/wiki/Project-Issues) page.
+
 ## Accessibility Standards
 Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility.
 
