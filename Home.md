@@ -10,6 +10,5 @@ The mission of Civic Opportunity is to ensure the success of Hack for LA as an o
 - Create inclusive opportunities for professional development
 
 ## Resources
-- The Project One Sheet should be revisited at least once quarterly and updated accordingly by the Product Manager(s)
 - [Project Team Google Drive](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ)
-- [Project One-Sheet Edit](https://drive.google.com/file/d/19Ttc0mkzkB6oENoO45oY3iosrX2zPk9w/view?usp=sharing))
+- [Project One-Sheet Edit](https://drive.google.com/file/d/19Ttc0mkzkB6oENoO45oY3iosrX2zPk9w/view?usp=sharing)
