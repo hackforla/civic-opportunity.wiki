@@ -2,7 +2,7 @@
 If you have not read the [Hack for LA's Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.
 
 1. Visit [Civic Opportunity Homepage](https://github.com/hackforla/civic-opportunity/wiki)
-2. Look at the [Team Page](https://github.com/hackforla/civic-opportunity/wiki/The-Team) and Slack our Product Manager(s) with your Gmail address
+2. Look at [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team) and Slack our Product Manager(s) with your Gmail address
 3. Join the [Civic Opportunity Slack channel](https://hackforla.slack.com/archives/C016CJZ8VTN) and introduce yourself to the channel
 4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ)
 5. Create Github profile/handle (if you don't already have an account) and message the #admin channel in Slack: "Please add <insert your GitHub handle here> to the Civic Opportunity Repo"
