@@ -38,4 +38,5 @@
 
 ## Archive
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
+
 [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
