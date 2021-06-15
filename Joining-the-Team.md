@@ -1,5 +1,5 @@
 ## Getting Started
-If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.
+If you have not read the [Hack for LA's Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.
 
 1. Visit [Civic Opportunity Homepage](https://github.com/hackforla/civic-opportunity/wiki)
 2. Slack our Product Manager(s) (https://github.com/hackforla/civic-opportunity/wiki/The-Team) with your Gmail address
