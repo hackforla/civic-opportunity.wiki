@@ -1,4 +1,4 @@
-## Homepage
+## Home
 [Welcome to Civic Opportunity](https://github.com/hackforla/civic-opportunity/wiki)
 
 ## Our Team
