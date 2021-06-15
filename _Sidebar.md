@@ -6,22 +6,12 @@
 
 [Joining the Team](https://github.com/hackforla/civic-opportunity/wiki/Joining-the-Team)
 
-## Our Output
-[Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
-
-[Special Projects](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)
-
-[Project Guides](https://github.com/hackforla/civic-opportunity/wiki/Project-Guides)
-
 ## Information
 [Resources](https://github.com/hackforla/civic-opportunity/wiki/Resources)
 
 [Project Quicklinks](https://github.com/hackforla/civic-opportunity/wiki/Project-Quicklinks)
 
 [Glossary] (in progress)
-
-## Social Media
-[Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
 
 ## Completed/Archive
 [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
@@ -39,3 +29,11 @@
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 
 [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
+
+[Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
+
+[Special Projects](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)
+
+[Project Guides](https://github.com/hackforla/civic-opportunity/wiki/Project-Guides)
+
+[Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
