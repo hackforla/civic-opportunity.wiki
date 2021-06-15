@@ -4,7 +4,7 @@ Welcome to the Civic Opportunity Project Team! This guide will help get you up t
 ## Getting Started
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.
 
-1. Visit [Civic Opportunity Wiki](https://github.com/hackforla/civic-opportunity/wiki)
+1. Visit [Civic Opportunity Homepage](https://github.com/hackforla/civic-opportunity/wiki)
 2. Slack our Product Manager(s) (https://github.com/hackforla/civic-opportunity/wiki/The-Team) with your Gmail address
 3. Join the [Civic Opportunity Slack channel](https://hackforla.slack.com/archives/C016CJZ8VTN) and introduce yourself to the channel
 4. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1LCOiWZD3DUXqSuOtqrOOtB2CAD-D3rPJ)
