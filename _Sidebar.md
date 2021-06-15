@@ -1,5 +1,5 @@
 ## Introduction
-[Welcome](https://github.com/hackforla/civic-opportunity/wiki)
+[Welcome to Civic Opportunity](https://github.com/hackforla/civic-opportunity/wiki)
 
 ## Our Team
 [The Team](https://github.com/hackforla/civic-opportunity/wiki/The-Team)
