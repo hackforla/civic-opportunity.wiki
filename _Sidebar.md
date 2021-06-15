@@ -6,8 +6,6 @@
 
 [Joining the Team](https://github.com/hackforla/civic-opportunity/wiki/Joining-the-Team)
 
-[Project Issues](https://github.com/hackforla/civic-opportunity/wiki/Project-Issues)
-
 ## Our Process
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 
