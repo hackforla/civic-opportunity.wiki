@@ -36,6 +36,6 @@
 
 [Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
 
-### Where we were storing our Process for how we approach inatitatives
+### Where we were storing our Process for how we approach initiatives
 [Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
 [Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
