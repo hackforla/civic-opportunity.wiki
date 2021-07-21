@@ -14,6 +14,8 @@
 [Glossary] (in progress)
 
 ## Completed/Archive
+
+### Initiatives
 [Role Definitions](https://github.com/hackforla/civic-opportunity/wiki/Role-Definitions)
 
 [Communities of Practice](https://github.com/hackforla/civic-opportunity/wiki/Communities-of-Practice)
@@ -26,14 +28,14 @@
 
 [Automation Components](https://github.com/hackforla/civic-opportunity/wiki/Automation-Components)
 
-[Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
-
 [Affinity Groups](https://github.com/hackforla/civic-opportunity/wiki/Affinity-Groups)
-
-[Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
 
 [Special Projects](https://github.com/hackforla/civic-opportunity/wiki/Special-Projects)
 
 [Project Guides](https://github.com/hackforla/civic-opportunity/wiki/Project-Guides)
 
 [Social Media Platforms](https://github.com/hackforla/civic-opportunity/wiki/Social-Media)
+
+### Where we were storing our Process for how we approach inatitatives
+[Process Overview](https://github.com/hackforla/civic-opportunity/wiki/Process-Overview)
+[Output Overview](https://github.com/hackforla/civic-opportunity/wiki/Output-Overview)
