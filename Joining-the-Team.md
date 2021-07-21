@@ -10,10 +10,18 @@ If you have not read the [Hack for LA's Guide for New Volunteers](https://www.ha
 7. Message the channel for meeting invites and attend our weekly meetings on Mondays and Thursdays @ 6pm PST
 8. After you have successfully joined the team, discuss feedback on your onboarding process with the team and edit this page as needed
 
+We use the GitHub Project Board to organize our work, please review our work in progress to get a sense of what everyone is working on, as well as looking at the board from the perspective of your role type
+- All issue
+- [Product Issues](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+product+management%22)
+- [UI/UX Design Issues]()
+- [UI/UX Research Issues]()
+
 ### Roles we are currently recruiting for:
 - None
 
 ### Roles we will be recruiting for soon ([express your interest now](https://forms.gle/E4hFpyPYm36FFb3X7)):
 - None
+
+
 
 If you are looking to join another project immediately, you can check out other projects staffed by Hack for LA, please see Hack for LA's [Getting Started](https://www.hackforla.org/getting-started) guide.
