@@ -12,7 +12,7 @@ If you have not read the [Hack for LA's Guide for New Volunteers](https://www.ha
 
 We use the GitHub Project Board to organize our work, please review our work in progress to get a sense of what everyone is working on, as well as looking at the board from the perspective of your role type
 - [All issue](https://github.com/hackforla/civic-opportunity/projects/1)
-- [Product Issues](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+product+management%22)
+- [Product Management Issues](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+product+management%22)
 - [UI/UX Research Issues](https://github.com/hackforla/civic-opportunity/projects/1?card_filter_query=label%3A%22role%3A+ux+research%22)
 - [UI/UX Design Issues]
 
