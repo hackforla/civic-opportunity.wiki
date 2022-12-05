@@ -33,6 +33,7 @@ A list of resources are provided below to help volunteers self-prepare for break
 - [Cracking the Coding Interview Book](https://www.amazon.com/Cracking-Coding-Interview-Programming-Questions/dp/0984782850/ref=sr_1_1?crid=X6EEG5ERCPPU&dchild=1&keywords=cracking+the+coding+interview&qid=1613923986&sprefix=cracking+%2Caps%2C177&sr=8-1)
 ### Job Hunting
 - [huntr](https://huntr.co/)
+- [LinkedIn>Interview Prep>Assessments](https://www.linkedin.com/interview-prep/assessments/urn:li:fsd_assessment:(1,a)/question/urn:li:fsd_assessmentQuestion:(10011,aq11)/)
 ### General Tech Resources
 - [Exponent Courses](https://www.tryexponent.com/)
 - [Salary Negotiation](https://candor.co/)
